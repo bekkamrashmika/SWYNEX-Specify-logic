@@ -52,3 +52,4 @@ Evidence and observed results are recorded in `output/validation-template-comple
 
 ## Limitations
 The data is fictional practice data. The Boolean function is inferred from the examples. No clocked state machine, physical timing, power, RTL simulation, synthesis, FPGA or hardware behaviour is claimed.
+
