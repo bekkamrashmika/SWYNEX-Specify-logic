@@ -2,3 +2,4 @@ test_id,test_case,expected_validation,observed_validation,pass_fail,evidence
 S01,Missing input_b,REJECT,REJECT,PASS,input_b: missing
 S02,Non-binary input_a,REJECT,REJECT,PASS,input_a: non-binary value 2
 S03,Non-binary reset,REJECT,REJECT,PASS,reset: non-binary value 3
+
