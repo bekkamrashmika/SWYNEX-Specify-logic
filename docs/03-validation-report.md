@@ -43,3 +43,4 @@ This is Python functional/data validation only; it is not Verilog RTL simulation
 
 ## Assumptions and limitations
 The four inputs are binary. Reset is interpreted as active-high for this dataset-derived truth table. No clock or timing field is supplied, so no synchronous/asynchronous reset timing or sequential behaviour is inferred. The practice data is fictional.
+
