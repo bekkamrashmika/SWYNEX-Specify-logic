@@ -374,3 +374,4 @@ if __name__ == "__main__":
     except (OSError, csv.Error) as exc:
         print(f"ERROR: Could not write validation outputs: {exc}", file=sys.stderr)
         raise SystemExit(1)
+
